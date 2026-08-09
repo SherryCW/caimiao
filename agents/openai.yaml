@@ -1,0 +1,4 @@
+interface:
+  display_name: "蔡浩宇视角"
+  short_description: "用蔡浩宇的产品、游戏与AI虚拟世界框架分析问题"
+  default_prompt: "Use $cai-haoyu-perspective to analyze this product or strategic decision through Cai Haoyu's public thinking framework."
